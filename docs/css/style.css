@@ -2459,61 +2459,32 @@ links
   padding-bottom: 100px;
 }
 
-.links__item:not(:last-of-type){
-  margin-bottom: 60px;
+.links-intro .txt--yugo18{
+  line-height: 2.75;
 }
 
-.links__hdg{
-  font-size: 2.4rem;
-  font-weight: bold;
-  color: #333;
-  border-left: 6px solid #009044;
-  padding: 0 0 12px 14px;
-  border-bottom: 1px solid #999;
-  margin-bottom: 30px;
-}
-
-.links__txt{
-  font-size: 1.6rem;
-  line-height: 2;
-  margin-bottom: 20px;
-}
-
-.links__note{
-  font-size: 1.4rem;
-}
-
-.links__btn--pdf{
+.links__nobr{
   display: inline-block;
-  font-size: 1.6rem;
-  font-weight: bold;
-  color: #058A44;
-  background-color: #E1F2E3;
-  border-radius: 4px;
-  padding: 15px 25px;
-  transition: 0.3s;
-}
-
-.links__btn--pdf:hover{
-  opacity: 1;
-  color: #FFF;
-  background-color: #058A44;
 }
 
 .links__btn_list li:not(:last-child){
-  margin-bottom: 12px;
+  margin-bottom: 20px;
 }
 
-.links__btn--pdf i{
-  margin-right: 8px;
+.links__btn_list .btn--round.icn-pdf{
+  max-width: none;
+  width: auto;
+  text-align: left;
+  padding-left: 75px;
 }
 
 @media screen and (max-width: 550px) {
   .childpage__main_hdg_txt{
     font-size: 2.8rem;
   }
-  .links__hdg{
-    font-size: 2rem;
+  .links__btn_list .btn--round.icn-pdf{
+    font-size: 1.6rem;
+    padding: 18px 25px 18px 70px;
   }
 }
 
