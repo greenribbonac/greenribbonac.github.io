@@ -2500,6 +2500,10 @@ links
   background-color: #058A44;
 }
 
+.links__btn_list li:not(:last-child){
+  margin-bottom: 12px;
+}
+
 .links__btn--pdf i{
   margin-right: 8px;
 }
