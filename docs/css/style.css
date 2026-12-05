@@ -2442,3 +2442,69 @@ join
     margin-bottom: 20px;
   }
 }
+
+/*////////////////////////
+
+links
+
+////////////////////////*/
+.childpage__main_hdg_txt{
+  font-family: 'GenJyuuGothic-Medium';
+  font-size: 4rem;
+  color: #058A44;
+  letter-spacing: 0.12em;
+}
+
+.links-intro{
+  padding-bottom: 100px;
+}
+
+.links-intro .txt--yugo18{
+  line-height: 2.75;
+}
+
+.links__nobr{
+  display: inline-block;
+}
+
+.links__btn_list li:not(:last-child){
+  margin-bottom: 20px;
+}
+
+.links__btn_list .btn--round.icn-pdf{
+  max-width: none;
+  width: auto;
+  text-align: left;
+  padding-left: 75px;
+}
+
+@media screen and (max-width: 550px) {
+  .childpage__main_hdg_txt{
+    font-size: 2.8rem;
+  }
+  .links__btn_list .btn--round.icn-pdf{
+    font-size: 1.6rem;
+    padding: 18px 25px 18px 70px;
+  }
+}
+
+@media screen and (min-width: 1081px) and (max-width: 1320px) {
+  header .gnav__item:not(.gnav__sns){
+    font-size: 1.4rem;
+    letter-spacing: 0.04em;
+    white-space: nowrap;
+  }
+  header .gnav__list{
+    gap: 10px;
+  }
+}
+
+@media screen and (min-width: 1081px) and (max-width: 1180px) {
+  header .gnav__item:not(.gnav__sns){
+    font-size: 1.3rem;
+    letter-spacing: 0;
+  }
+  header .gnav__list{
+    gap: 6px;
+  }
+}
